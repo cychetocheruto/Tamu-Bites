@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Tamu Bites | Food Ordering</title>
+    <link rel="stylesheet" href="Tamu Bites.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Tamu<span>Bites.</span></h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <button class="cart-button" id="cart-toggle">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">WELCOME TO TAMU BITES</p>
+                <h2>Delicious Food,<br>
+                    Delivered To You.</h2>
+                <p>
+                    Enjoy freshly prepared meals made with love.
+                    Order your favourites from the comfort of your home.
+                </p>
+                <a href="#menu" class="order-button">Order Now</a>
+            </div>
+        </section>
+
+        <section class="menu-section" id="menu">
+            <h2>Explore Our Menu</h2>
+            <p class="section-description">
+                Discover delicious meals at affordable prices.
+            </p>
+
+            <div class="food-grid">
+
+                <div class="food-card">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                        alt="Beef Burger">
+                    </div>
+                    <h3>Beef Burger</h3>
+                    <p>Juicy beef burger with fresh vegetables.</p>
+                    <div class="food-bottom">
+                        <strong>KSh 450</strong>
+                        <button class="add-button"
+                            data-name="Beef Burger"
+                            data-price="450">Add +</button>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+                        alt="Chicken Pizza">
+                    </div>
+                    <h3>Chicken Pizza</h3>
+                    <p>Delicious pizza topped with chicken and cheese.</p>
+                    <div class="food-bottom">
+                        <strong>KSh 850</strong>
+                        <button class="add-button"
+                            data-name="Chicken Pizza"
+                            data-price="850">Add +</button>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600"
+                        alt="Fried Chicken">
+                    </div>
+                    <h3>Fried Chicken</h3>
+                    <p>Crispy chicken served with tasty sides.</p>
+                    <div class="food-bottom">
+                        <strong>KSh 600</strong>
+                        <button class="add-button"
+                            data-name="Fried Chicken"
+                            data-price="600">Add +</button>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600"
+                        alt="Chips">
+                    </div>
+                    <h3>Chips</h3>
+                    <p>Golden, crispy and freshly prepared fries.</p>
+                    <div class="food-bottom">
+                        <strong>KSh 200</strong>
+                        <button class="add-button"
+                            data-name="Chips"
+                            data-price="200">Add +</button>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+                        alt="Chicken Pilau">
+                    </div>
+                    <h3>Chicken Pilau</h3>
+                    <p>Swahili-style spiced rice with chicken.</p>
+                    <div class="food-bottom">
+                        <strong>KSh 500</strong>
+                        <button class="add-button"
+                            data-name="Chicken Pilau"
+                            data-price="500">Add +</button>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600"
+                        alt="Fresh juice">
+                    </div>
+                    <h3>Fresh Juice</h3>
+                    <p>Refreshing chilled fruit juice.</p>
+                    <div class="food-bottom">
+                        <strong>KSh 150</strong>
+                        <button class="add-button"
+                            data-name="Fresh Juice"
+                            data-price="150">Add +</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>About Tamu Bites</h2>
+            <p>
+                We believe every meal should be an experience.
+                Tamu Bites brings delicious food closer to you.
+            </p>
+        </section>
+    </main>
+
+    <section class="cart-section" id="cart-section">
+        <div class="cart-content">
+            <button id="close-cart" class="close-button">✕</button>
+            <h2>Your Shopping Cart</h2>
+
+            <div id="cart-items">
+                Your cart is empty.
+            </div>
+
+            <div class="cart-summary">
+
+    <p>Food Subtotal: KSh
+        <span id="cart-subtotal">0</span>
+    </p>
+
+    <p>Delivery Fee: KSh
+        <span id="cart-delivery-fee">0</span>
+    </p>
+
+    <h3>Grand Total: KSh
+        <span id="cart-total">0</span>
+    </h3>
+
+</div>
+
+            <button id="checkout-button" class="order-button">
+                Proceed to Checkout
+            </button>
+        </div>
+    </section>
+    <!-- CHECKOUT SECTION -->
+<section class="checkout-section" id="checkout-section">
+
+    <div class="checkout-container">
+
+        <button type="button" id="back-to-cart">
+            ← Back to Cart
+        </button>
+
+        <h2>Complete Your Order</h2>
+        <p>Just a few details and your food will be on its way!</p>
+
+        <div class="checkout-summary">
+            <h3>Your Order Summary</h3>
+
+            <div id="checkout-items"></div>
+
+            <div class="summary-total">
+                <p>Food Total: KSh <span id="food-total">0</span></p>
+                <p>Delivery Fee: KSh <span id="delivery-fee">150</span></p>
+                <h3>Grand Total: KSh <span id="grand-total">0</span></h3>
+            </div>
+        </div>
+
+        <form id="checkout-form">
+
+            <h3>Delivery Information</h3>
+
+            <label for="customer-name">Full Name</label>
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Enter your full name"
+                required>
+
+            <label for="customer-phone">Phone Number</label>
+            <input
+                type="tel"
+                id="customer-phone"
+                placeholder="07XXXXXXXX"
+                pattern="(07|01)[0-9]{8}"
+                title="Enter a valid Kenyan phone number, e.g. 0712345678"
+                required>
+
+            <label for="delivery-location">Delivery Location</label>
+            <textarea
+                id="delivery-location"
+                placeholder="Enter your estate, street or area"
+                required></textarea>
+
+            <label for="payment-method">Payment Method</label>
+            <select id="payment-method" required>
+                <option value="">Select payment method</option>
+                <option value="M-Pesa">M-Pesa</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+            </select>
+
+            <button type="submit" class="order-button">
+                Place My Order
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+    <footer>
+        <p>© 2026 Tamu Bites. All Rights Reserved.</p>
+    </footer>
+
+    <script src="Tamu Bites.js"></script>
+</body>
+</html>
